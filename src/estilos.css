@@ -1,0 +1,452 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #dbeafe, #ede9fe, #fce7f3);
+  color: #1e293b;
+}
+
+/* ================= NAVBAR ================= */
+
+.barra-navegacion {
+  background: linear-gradient(90deg, #2563eb, #7c3aed, #db2777);
+  color: white;
+  padding: 20px 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 25px rgba(79, 70, 229, 0.35);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo span {
+  font-size: 35px;
+}
+
+.logo h2 {
+  font-size: 28px;
+}
+
+.menu button {
+  margin-left: 12px;
+  padding: 11px 22px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #4f46e5;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu button:hover {
+  transform: translateY(-3px);
+  background: #f5f3ff;
+}
+
+/* ================= CONTENEDOR ================= */
+
+.contenedor {
+  width: 92%;
+  max-width: 1300px;
+  margin: 35px auto;
+}
+
+/* ================= PAGINA INICIO ================= */
+
+.hero {
+  background: linear-gradient(135deg, #2563eb, #7c3aed, #db2777);
+  padding: 45px;
+  border-radius: 35px;
+  color: white;
+  box-shadow: 0 15px 35px rgba(79, 70, 229, 0.35);
+}
+
+.hero-texto {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.etiqueta {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  backdrop-filter: blur(10px);
+}
+
+.hero h1 {
+  margin-top: 25px;
+  font-size: 50px;
+}
+
+.hero p {
+  max-width: 900px;
+  margin: 25px auto;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+/* ================= TARJETAS CRUD ================= */
+
+.tarjetas-inicio {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card-crud {
+  position: relative;
+  overflow: hidden;
+  min-height: 230px;
+  border-radius: 28px;
+  padding: 30px;
+  color: white;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  transition: 0.35s;
+}
+
+.card-crud:hover {
+  transform: translateY(-10px);
+}
+
+.card-crud::before {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  right: -45px;
+  top: -45px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.card-crud span {
+  font-size: 50px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.card-crud h3 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.card-crud p {
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.crear {
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+}
+
+.leer {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+}
+
+.actualizar {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+.eliminar {
+  background: linear-gradient(135deg, #dc2626, #fb7185);
+}
+
+/* ================= SECCIONES ================= */
+
+.seccion,
+.buscador,
+.lista {
+  background: rgba(255, 255, 255, 0.94);
+  padding: 30px;
+  border-radius: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 12px 35px rgba(79, 70, 229, 0.15);
+}
+
+/* ================= TITULOS ================= */
+
+.formulario h2,
+.buscador h2,
+.lista h2,
+.titulo-pagina {
+  color: #4f46e5;
+  margin-bottom: 22px;
+}
+
+.titulo-pagina {
+  text-align: center;
+  font-size: 42px;
+}
+
+/* ================= FORMULARIO ================= */
+
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.formulario input,
+.formulario select,
+.buscador input {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #ddd6fe;
+  border-radius: 14px;
+  font-size: 15px;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.buscador input:focus {
+  outline: none;
+  border-color: #7c3aed;
+}
+
+.formulario button {
+  grid-column: 1 / 3;
+  padding: 16px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.formulario button:hover {
+  opacity: 0.9;
+}
+
+/* ================= LISTA ================= */
+
+.grid-estudiantes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* ================= TARJETA ================= */
+
+.tarjeta {
+  background: white;
+  padding: 24px;
+  border-radius: 20px;
+  border-left: 8px solid #7c3aed;
+  box-shadow: 0 10px 25px rgba(30, 64, 175, 0.13);
+}
+
+.formulario h2 {
+  text-align: center;
+  grid-column: 1 / 3;
+} 
+
+.tarjeta h3 {
+  color: #4f46e5;
+  margin-bottom: 15px;
+}
+
+.tarjeta p {
+  margin-bottom: 8px;
+}
+
+/* ================= BOTONES ================= */
+
+.acciones {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+.btn-editar,
+.btn-eliminar {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 13px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-editar {
+  background: linear-gradient(90deg, #16a34a, #22c55e);
+}
+
+.btn-eliminar {
+  background: linear-gradient(90deg, #dc2626, #f43f5e);
+}
+
+.btn-editar:hover,
+.btn-eliminar:hover {
+  transform: scale(1.05);
+}
+
+/* ================= MENSAJE ================= */
+
+.mensaje-vacio {
+  padding: 20px;
+  border-radius: 16px;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.logo svg {
+  font-size: 38px;
+}
+
+.menu button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.formulario h2,
+.buscador h2,
+.lista h2,
+.etiqueta-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.icono-card {
+  font-size: 55px;
+  margin-bottom: 18px;
+}
+
+.icono-contador {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.tarjeta p svg {
+  color: #7c3aed;
+  margin-right: 6px;
+}
+
+.acciones button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.panel-estudiantes {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #2563eb, #7c3aed, #db2777);
+  padding: 15px;
+  border-radius: 34px;
+  color: white;
+  margin-bottom: 32px;
+  box-shadow: 0 20px 45px rgba(79, 70, 229, 0.35);
+}
+
+.panel-estudiantes::before {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  right: -70px;
+  top: -80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.panel-estudiantes::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  right: 170px;
+  bottom: -80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.panel-contenido {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 130px 1fr 260px;
+  gap: 30px;
+  align-items: center;
+}
+
+.panel-icono-principal {
+  width: 120px;
+  height: 120px;
+  background: white;
+  color: #6d28d9;
+  border-radius: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 62px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+}
+
+.panel-texto h1 {
+  font-size: 36px;
+  margin: 15px 0 12px;
+  letter-spacing: -1px;
+}
+
+.panel-texto p {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 800px;
+}
+
+.etiqueta-panel {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: rgba(255, 255, 255, 0.22);
+  padding: 11px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  backdrop-filter: blur(10px);
+}
+
+.contador-estudiantes {
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 28px;
+  padding: 28px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  box-shadow: inset 0 0 25px rgba(255, 255, 255, 0.08);
+}
+
+.icono-contador {
+  font-size: 42px;
+  margin-bottom: 8px;
+}
+
+.contador-estudiantes span {
+  display: block;
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.contador-estudiantes p {
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
